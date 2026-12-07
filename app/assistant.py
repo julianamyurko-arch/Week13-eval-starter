@@ -17,7 +17,7 @@ import requests
 
 BASE_DIR = Path(__file__).parent
 LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "http://localhost:9000/v1")
-PROMPT_VERSION = os.environ.get("PROMPT_VERSION", "v1")
+PROMPT_VERSION = os.environ.get("PROMPT_VERSION", "v2")
 TIMEOUT_SECONDS = float(os.environ.get("LLM_TIMEOUT_SECONDS", "10"))
 
 STOP_WORDS = {
